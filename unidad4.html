@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+<link rel="stylesheet" href="styles.css">
+
+<script>
+tailwind.config = { darkMode: "class" }
+</script>
+</head>
+
+<body class="font-body-md">
+<div class="fixed inset-0 -z-10 bg-fondo"></div>
+
+<div class="liquid-blob w-[500px] h-[500px] bg-cyan-400/20 top-[-100px] left-[-100px] rounded-full"></div>
+<div class="liquid-blob w-[600px] h-[600px] bg-indigo-500/20 bottom-[-200px] right-[-100px] rounded-full"></div>
+
+<!-- BOTÓN -->
+<button onclick="toggleMenu()" 
+class="fixed top-6 left-6 z-50 w-12 h-12 rounded-full glass-card flex items-center justify-center text-white text-xl">
+☰
+</button>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 py-3 mt-6 mx-auto w-[80%] max-w-5xl rounded-full border border-white/10 backdrop-blur-xl bg-white/5 shadow-[0_8px_32px_rgba(0,0,0,0.25)]">
+
+    <!-- IZQUIERDA -->
+    <div class="text-lg font-bold text-cyan-400">
+        Unidad 4
+    </div>
+
+    <!-- DERECHA -->
+    <div class="text-sm font-semibold text-white opacity-80">
+        Endi
+    </div>
+
+</nav>
+
+<!-- MENÚ -->
+<aside id="menu" class="fixed top-0 left-[-340px] w-80 h-full p-6 transition-all duration-500 z-50">
+<div class="h-full glass-card rounded-[40px] p-6 flex flex-col">
+
+<div class="flex justify-between mb-8">
+<h2 class="text-white font-bold">Contenido</h2>
+<button onclick="toggleMenu()">✕</button>
+</div>
+
+<div class="mt-auto space-y-3">
+<p class="text-cyan-400 text-sm">Unidades</p>
+
+<ul class="space-y-2">
+<li onclick="window.location.href='index.html'" class="p-3 hover:bg-white/5 cursor-pointer">Inicio</li>
+<li onclick="window.location.href='unidad1.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 1</li>
+<li onclick="window.location.href='unidad2.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 2</li>
+<li onclick="window.location.href='unidad3.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 3</li>
+<li onclick="window.location.href='unidad4.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 4</li>
+</ul>
+</div>
+
+</div>
+</aside>
+
+<!-- CONTENIDO -->
+<main class="px-8 pt-40 pb-20 flex items-center justify-center min-h-[70vh] text-center">
+
+<div class="glass-card p-10 rounded-3xl max-w-xl w-full">
+
+<h2 class="text-3xl font-bold text-cyan-400 mb-4">Unidad 4</h2>
+
+<p class="text-slate-400 mb-6">Contenido en desarrollo</p>
+
+<div class="glass-card p-6 rounded-2xl">
+<p class="text-2xl font-semibold text-white animate-pulse">
+🚧 Próximamente 🚧
+</p>
+
+<p class="text-slate-400 text-sm mt-3">
+Estamos preparando el contenido de esta unidad.
+</p>
+</div>
+
+</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

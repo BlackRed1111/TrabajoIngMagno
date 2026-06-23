@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+<link rel="stylesheet" href="styles.css">
+
+<script>
+tailwind.config = { darkMode: "class" }
+</script>
+</head>
+
+<body class="font-body-md">
+
+<div class="fixed inset-0 -z-10 bg-fondo"></div>
+
+<!-- FONDO -->
+<div class="liquid-blob w-[500px] h-[500px] bg-cyan-400/20 top-[-100px] left-[-100px] rounded-full"></div>
+<div class="liquid-blob w-[600px] h-[600px] bg-indigo-500/20 bottom-[-200px] right-[-100px] rounded-full"></div>
+
+<!-- BOTÓN -->
+<button onclick="toggleMenu()" 
+class="fixed top-6 left-6 z-50 w-12 h-12 rounded-full glass-card flex items-center justify-center text-white text-xl">
+☰
+</button>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 py-3 mt-6 mx-auto w-[80%] max-w-5xl rounded-full border border-white/10 backdrop-blur-xl bg-white/5 shadow-[0_8px_32px_rgba(0,0,0,0.25)]">
+
+    <!-- IZQUIERDA -->
+    <div class="text-lg font-bold text-cyan-400">
+        Unidad 2
+    </div>
+
+    <!-- DERECHA -->
+    <div class="text-sm font-semibold text-white opacity-80">
+        Endi
+    </div>
+
+</nav>
+
+<!-- MENÚ -->
+<aside id="menu" class="fixed top-0 left-[-340px] w-80 h-full p-6 transition-all duration-500 z-50">
+<div class="h-full glass-card rounded-[40px] p-6 flex flex-col">
+
+<div class="flex justify-between mb-8">
+<h2 class="text-white font-bold">Contenido</h2>
+<button onclick="toggleMenu()">✕</button>
+</div>
+
+<div>
+<p class="text-cyan-400 text-sm mb-3">Unidad 2</p>
+
+<ul class="space-y-2">
+<li onclick="irA('semana5')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 5</li>
+<li onclick="irA('semana6')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 6</li>
+<li onclick="irA('semana7')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 7</li>
+<li onclick="irA('semana8')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 8</li>
+</ul>
+</div>
+
+<div class="mt-auto space-y-3">
+<p class="text-cyan-400 text-sm">Unidades</p>
+
+<ul class="space-y-2">
+<li onclick="window.location.href='index.html'" class="p-3 hover:bg-white/5 cursor-pointer">Inicio</li>
+<li onclick="window.location.href='unidad1.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 1</li>
+<li onclick="window.location.href='unidad2.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 2</li>
+<li onclick="window.location.href='unidad3.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 3</li>
+<li onclick="window.location.href='unidad4.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 4</li>
+</ul>
+</div>
+
+</div>
+</aside>
+
+<!-- CONTENEDOR -->
+<div class="w-full max-w-[1440px] mx-auto">
+
+<main class="px-8 pt-40 pb-20 space-y-24">
+
+<!-- ================= SEMANA 5 ================= -->
+<section id="semana5" class="space-y-10">
+
+<!-- Título -->
+<div class="glass-card p-8 rounded-3xl">
+<h2 class="text-3xl font-bold text-cyan-400 mb-2">Semana 5</h2>
+<p class="text-slate-400">Sistemas de información en los negocios e inteligencia de negocios</p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<!-- TEXTO -->
+<div class="space-y-6">
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Sistemas de información en los negocios</h3>
+<p class="text-slate-400">
+Los sistemas de información permiten a las empresas gestionar datos, optimizar procesos y mejorar la toma de decisiones.
+Se utilizan en áreas como ventas, finanzas, logística y recursos humanos.
+</p>
+
+<ul class="mt-4 space-y-2 text-slate-300 text-sm">
+<li>✔ Automatización de procesos empresariales</li>
+<li>✔ Mejora en la toma de decisiones</li>
+<li>✔ Integración de áreas organizacionales</li>
+</ul>
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Inteligencia de negocios (BI)</h3>
+<p class="text-slate-400">
+La inteligencia de negocios (Business Intelligence) se enfoca en analizar datos para convertirlos en información útil.
+Permite detectar patrones, tendencias y apoyar decisiones estratégicas.
+</p>
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Bases de datos y gestión de información</h3>
+
+<ul class="text-sm text-slate-300 space-y-2">
+<li>✔ Bases de datos → almacenamiento estructurado</li>
+<li>✔ DBMS → gestión y control de datos</li>
+<li>✔ Seguridad de la información</li>
+<li>✔ Calidad y disponibilidad de datos</li>
+</ul>
+            
+<p class="text-slate-400 text-sm mt-3">
+Una buena administración de datos garantiza información confiable para la empresa.
+</p>
+</div>
+
+</div>
+
+
+
+<!-- IMAGEN -->
+<div class="glass-card rounded-3xl h-[300px] overflow-hidden">
+<img src="img/img05.png" 
+     alt="Business Intelligence y Sistemas"
+     class="w-full h-full object-cover">
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= SEMANA 6 ================= -->
+<section id="semana6" class="space-y-10">
+
+    <div class="glass-card p-8 rounded-3xl">
+    <h2 class="text-3xl font-bold text-indigo-400 mb-2">Semana 6</h2>
+    <p class="text-slate-400">
+    Diseño de la estructura informática integral de los sistemas de información gerencial
+    </p>
+    </div>
+    
+    
+    <div class="grid md:grid-cols-2 gap-8">
+    
+    
+    <div class="space-y-6">
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Estructura informática integral
+    </h3>
+    
+    <p class="text-slate-400">
+    La estructura informática integral permite organizar los recursos tecnológicos,
+    procesos y datos de una empresa para apoyar la gestión administrativa y la toma
+    de decisiones.
+    </p>
+    
+    <ul class="mt-4 text-sm text-slate-300 space-y-2">
+    <li>✔ Recursos tecnológicos</li>
+    <li>✔ Procesos organizacionales</li>
+    <li>✔ Información empresarial</li>
+    </ul>
+    
+    </div>
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Modelo EPS
+    </h3>
+    
+    <p class="text-slate-400">
+    El modelo Entrada-Proceso-Salida permite comprender cómo los sistemas reciben
+    datos, los transforman y generan información útil.
+    </p>
+    
+    
+    <ul class="text-sm text-slate-300 mt-3 space-y-2">
+    <li>Entrada → Datos iniciales</li>
+    <li>Proceso → Transformación de información</li>
+    <li>Salida → Resultados para decisiones</li>
+    </ul>
+    
+    </div>
+    
+    
+    </div>
+    
+    
+    <div class="glass-card rounded-3xl h-[300px] overflow-hidden">
+    
+    <img src="img/img06.png"
+    class="w-full h-full object-cover">
+    
+    </div>
+    
+    
+    </div>
+    
+    </section>
+    
+    
+    
+    <!-- ================= SEMANA 7 ================= -->
+    
+    <section id="semana7" class="space-y-10">
+    
+    
+    <div class="glass-card p-8 rounded-3xl">
+    
+    <h2 class="text-3xl font-bold text-cyan-400 mb-2">
+    Semana 7
+    </h2>
+    
+    <p class="text-slate-400">
+    Aplicaciones empresariales y EAS
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="grid md:grid-cols-2 gap-8">
+    
+    
+    <div class="space-y-6">
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Enterprise Application Software
+    </h3>
+    
+    <p class="text-slate-400">
+    Las aplicaciones empresariales integran diferentes áreas de una organización
+    permitiendo compartir información y mejorar los procesos internos.
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Tipos de sistemas empresariales
+    </h3>
+    
+    <ul class="text-sm text-slate-300 space-y-2">
+    
+    <li>CRM → Gestión de clientes</li>
+    <li>SCM → Gestión de cadena de suministro</li>
+    <li>ERP → Integración empresarial</li>
+    <li>SIG → Sistemas de información gerencial</li>
+    
+    </ul>
+    
+    </div>
+    
+    
+    </div>
+    
+    
+    <div class="glass-card rounded-3xl h-[300px] overflow-hidden">
+    
+    <img src="img/img07.png"
+    class="w-full h-full object-cover">
+    
+    </div>
+    
+    
+    </div>
+    
+    </section>
+    
+    
+    
+    <!-- ================= SEMANA 8 ================= -->
+    
+    <section id="semana8" class="space-y-10">
+    
+    
+    <div class="glass-card p-8 rounded-3xl">
+    
+    <h2 class="text-3xl font-bold text-indigo-300 mb-2">
+    Semana 8
+    </h2>
+    
+    <p class="text-slate-400">
+    Gestión de aplicaciones para nube híbrida
+    </p>
+    
+    </div>
+    
+    
+    <div class="grid md:grid-cols-2 gap-8">
+    
+    
+    <div class="space-y-6">
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold">
+    Nube híbrida
+    </h3>
+    
+    <p class="text-slate-400 mt-3">
+    Combina infraestructura privada y servicios públicos en la nube,
+    permitiendo flexibilidad, escalabilidad y control de recursos.
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold">
+    Beneficios empresariales
+    </h3>
+    
+    
+    <ul class="text-sm text-slate-300 space-y-2">
+    
+    <li>✔ Mayor disponibilidad</li>
+    <li>✔ Optimización de costos</li>
+    <li>✔ Escalabilidad tecnológica</li>
+    <li>✔ Seguridad de información</li>
+    
+    </ul>
+    
+    </div>
+    
+    
+    </div>
+    
+    
+    <div class="glass-card rounded-3xl h-[300px] overflow-hidden">
+    
+    <img src="img/img08.png"
+    class="w-full h-full object-cover">
+    
+    </div>
+    
+    
+    </div>
+    
+    </section>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

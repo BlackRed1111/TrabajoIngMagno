@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+<link rel="stylesheet" href="styles.css">
+
+<script>
+tailwind.config = { darkMode: "class" }
+</script>
+</head>
+
+<body class="font-body-md">
+<div class="fixed inset-0 -z-10 bg-fondo"></div>
+
+<div class="liquid-blob w-[500px] h-[500px] bg-cyan-400/20 top-[-100px] left-[-100px] rounded-full"></div>
+<div class="liquid-blob w-[600px] h-[600px] bg-indigo-500/20 bottom-[-200px] right-[-100px] rounded-full"></div>
+
+<!-- BOTÓN -->
+<button onclick="toggleMenu()" 
+class="fixed top-6 left-6 z-50 w-12 h-12 rounded-full glass-card flex items-center justify-center text-white text-xl">
+☰
+</button>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 py-3 mt-6 mx-auto w-[80%] max-w-5xl rounded-full border border-white/10 backdrop-blur-xl bg-white/5 shadow-[0_8px_32px_rgba(0,0,0,0.25)]">
+
+    <!-- IZQUIERDA -->
+    <div class="text-lg font-bold text-cyan-400">
+        Unidad 3
+    </div>
+
+    <!-- DERECHA -->
+    <div class="text-sm font-semibold text-white opacity-80">
+        Endi
+    </div>
+
+</nav>
+
+<!-- MENÚ -->
+<aside id="menu" class="fixed top-0 left-[-340px] w-80 h-full p-6 transition-all duration-500 z-50">
+<div class="h-full glass-card rounded-[40px] p-6 flex flex-col">
+
+<div class="flex justify-between mb-8">
+<h2 class="text-white font-bold">Contenido</h2>
+<button onclick="toggleMenu()">✕</button>
+</div>
+
+<div>
+    <p class="text-cyan-400 text-sm mb-3">Unidad 3</p>
+    
+    <ul class="space-y-2">
+    <li onclick="irA('semana9')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 9</li>
+    <li onclick="irA('semana10')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 10</li>
+    <li onclick="irA('semana11')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 11</li>
+    <li onclick="irA('semana12')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 12</li>
+    </ul>
+    </div>
+
+<div class="mt-auto space-y-3">
+<p class="text-cyan-400 text-sm">Unidades</p>
+
+<ul class="space-y-2">
+<li onclick="window.location.href='index.html'" class="p-3 hover:bg-white/5 cursor-pointer">Inicio</li>
+<li onclick="window.location.href='unidad1.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 1</li>
+<li onclick="window.location.href='unidad2.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 2</li>
+<li onclick="window.location.href='unidad3.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 3</li>
+<li onclick="window.location.href='unidad4.html'" class="p-3 hover:bg-white/5 cursor-pointer">Unidad 4</li>
+</ul>
+</div>
+
+</div>
+</aside>
+
+<!-- CONTENIDO -->
+<div class="w-full max-w-[1440px] mx-auto">
+
+    <main class="px-8 pt-40 pb-20 space-y-24">
+    
+    
+    <!-- ================= SEMANA 9 ================= -->
+    
+    <section id="semana9" class="space-y-10">
+    
+    
+    <div class="glass-card p-8 rounded-3xl">
+    
+    <h2 class="text-3xl font-bold text-cyan-400 mb-2">
+    Semana 9
+    </h2>
+    
+    <p class="text-slate-400">
+    Gobierno de TI y alineamiento estratégico
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="grid md:grid-cols-2 gap-8">
+    
+    
+    <div class="space-y-6">
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Gobierno de TI
+    </h3>
+    
+    <p class="text-slate-400">
+    
+    El gobierno de tecnologías de información permite dirigir,
+    controlar y evaluar los recursos tecnológicos de una organización,
+    alineándolos con sus objetivos estratégicos.
+    
+    </p>
+    
+    
+    <ul class="mt-4 text-sm text-slate-300 space-y-2">
+    
+    <li>✔ Control de recursos tecnológicos</li>
+    <li>✔ Creación de valor empresarial</li>
+    <li>✔ Gestión eficiente de TI</li>
+    
+    </ul>
+    
+    
+    </div>
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Gestión de procesos
+    </h3>
+    
+    <p class="text-slate-400">
+    
+    Permite analizar y mejorar los procesos internos mediante
+    el uso adecuado de tecnologías y sistemas de información.
+    
+    </p>
+    
+    
+    </div>
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="glass-card rounded-3xl h-[300px] overflow-hidden">
+    
+    <img src="img/img09.png"
+    class="w-full h-full object-cover">
+    
+    </div>
+    
+    
+    
+    </div>
+    
+    
+    </section>
+    
+    
+    
+    
+    
+    <!-- ================= SEMANA 10 ================= -->
+    
+    <section id="semana10" class="space-y-10">
+    
+    
+    <div class="glass-card p-8 rounded-3xl">
+    
+    <h2 class="text-3xl font-bold text-indigo-400 mb-2">
+    Semana 10
+    </h2>
+    
+    <p class="text-slate-400">
+    Gestión y estrategia del servicio
+    </p>
+    
+    </div>
+    
+    
+    
+    
+    <div class="grid md:grid-cols-2 gap-8">
+    
+    
+    
+    <div class="space-y-6">
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Gestión de servicios TI
+    </h3>
+    
+    
+    <p class="text-slate-400">
+    
+    La gestión de servicios busca entregar soluciones tecnológicas
+    de calidad que respondan a las necesidades de los usuarios.
+    
+    </p>
+    
+    
+    <ul class="mt-4 text-sm text-slate-300 space-y-2">
+    
+    <li>✔ Administración de servicios</li>
+    <li>✔ Mejora continua</li>
+    <li>✔ Calidad tecnológica</li>
+    
+    </ul>
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Estrategia del servicio
+    </h3>
+    
+    
+    <p class="text-slate-400">
+    
+    Define cómo los servicios tecnológicos generan valor
+    para la organización y sus clientes.
+    
+    </p>
+    
+    
+    </div>
+    
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="glass-card rounded-3xl h-[300px] overflow-hidden">
+    
+    <img src="img/img10.png"
+    class="w-full h-full object-cover">
+    
+    </div>
+    
+    
+    
+    </div>
+    
+    
+    
+    </section>
+    
+    
+    
+    
+    
+    
+    <!-- ================= SEMANA 11 ================= -->
+    
+    <section id="semana11" class="space-y-10">
+    
+    
+    
+    <div class="glass-card p-8 rounded-3xl">
+    
+    <h2 class="text-3xl font-bold text-cyan-400 mb-2">
+    Semana 11
+    </h2>
+    
+    
+    <p class="text-slate-400">
+    Diseño y transición del servicio
+    </p>
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="grid md:grid-cols-2 gap-8">
+    
+    
+    
+    <div class="space-y-6">
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Diseño del servicio
+    </h3>
+    
+    
+    <p class="text-slate-400">
+    
+    Consiste en planificar servicios tecnológicos eficientes,
+    seguros y adaptados a los requerimientos del negocio.
+    
+    </p>
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Transición del servicio
+    </h3>
+    
+    
+    <p class="text-slate-400">
+    
+    Permite implementar cambios tecnológicos reduciendo riesgos
+    y manteniendo la continuidad operativa.
+    
+    </p>
+    
+    
+    </div>
+    
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="glass-card rounded-3xl h-[300px] overflow-hidden">
+    
+    <img src="img/img11.png"
+    class="w-full h-full object-cover">
+    
+    </div>
+    
+    
+    
+    </div>
+    
+    
+    
+    </section>
+    
+    
+    
+    
+    
+    
+    <!-- ================= SEMANA 12 ================= -->
+    
+    
+    <section id="semana12" class="space-y-10">
+    
+    
+    
+    <div class="glass-card p-8 rounded-3xl">
+    
+    <h2 class="text-3xl font-bold text-indigo-300 mb-2">
+    Semana 12
+    </h2>
+    
+    
+    <p class="text-slate-400">
+    Gestión del cambio, conocimiento e incidencias
+    </p>
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="grid md:grid-cols-2 gap-8">
+    
+    
+    
+    <div class="space-y-6">
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Gestión del cambio
+    </h3>
+    
+    
+    <p class="text-slate-400">
+    
+    Controla las modificaciones dentro de los servicios TI
+    para evitar impactos negativos en la organización.
+    
+    </p>
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="glass-card p-6 rounded-2xl">
+    
+    <h3 class="text-xl font-semibold mb-3">
+    Gestión de eventos e incidencias
+    </h3>
+    
+    
+    <ul class="text-sm text-slate-300 space-y-2">
+    
+    
+    <li>Eventos → Situaciones detectadas</li>
+    
+    <li>Incidentes → Fallas del servicio</li>
+    
+    <li>Problemas → Causas de errores</li>
+    
+    <li>Centro de servicio → Atención al usuario</li>
+    
+    
+    </ul>
+    
+    
+    </div>
+    
+    
+    
+    </div>
+    
+    
+    
+    
+    <div class="glass-card rounded-3xl h-[300px] overflow-hidden">
+    
+    <img src="img/img12.png"
+    class="w-full h-full object-cover">
+    
+    </div>
+    
+    
+    
+    </div>
+    
+    
+    
+    </section>
+    
+    
+    
+    </main>
+    
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

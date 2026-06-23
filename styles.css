@@ -1,0 +1,88 @@
+/* RESET BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+/* 🔥 FONDO PROFESIONAL (SIN BUGS) */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background-color: #121414;
+    background-image: 
+        radial-gradient(circle at 20% 30%, rgba(47, 217, 244, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(49, 49, 192, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 50% 50%, rgba(18, 20, 20, 1) 0%, rgba(18, 20, 20, 1) 100%);
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* TEXTO */
+body {
+    color: #e2e2e2;
+    font-family: 'Inter', sans-serif;
+}
+
+/* GLASS */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* BLOBS */
+.liquid-blob {
+    filter: blur(80px);
+    z-index: -1;
+    position: absolute;
+}
+
+/* SCROLL SUAVE */
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR FIX SOLAPE */
+main {
+    padding-top: 140px;
+}
+
+section {
+    scroll-margin-top: 140px;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        width: 90% !important;
+    }
+
+    #menu {
+        width: 85% !important;
+    }
+}
+/* CONTROL DE CAPAS (IMPORTANTE) */
+nav {
+    z-index: 30 !important;
+}
+
+#menu {
+    z-index: 60 !important;
+}
+
+/* Avatar SIEMPRE visible dentro del nav */
+nav img {
+    position: relative;
+    z-index: 31;
+}

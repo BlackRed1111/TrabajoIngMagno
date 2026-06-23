@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<!-- TU CSS -->
+<link rel="stylesheet" href="styles.css">
+
+<script>
+tailwind.config = {
+    darkMode: "class"
+}
+</script>
+
+</head>
+
+<body class="font-body-md">
+    <div class="fixed inset-0 -z-10 bg-fondo"></div>
+
+<!-- FONDO -->
+<div class="liquid-blob w-[500px] h-[500px] bg-cyan-400/20 top-[-100px] left-[-100px] rounded-full"></div>
+<div class="liquid-blob w-[600px] h-[600px] bg-indigo-500/20 bottom-[-200px] right-[-100px] rounded-full"></div>
+
+<!-- BOTÓN HAMBURGUESA -->
+<button id="btnMenu" onclick="toggleMenu()" 
+class="fixed top-6 left-6 z-50 w-12 h-12 rounded-full glass-card flex items-center justify-center text-white text-xl hover:scale-110 transition-all border border-white/10">
+☰
+</button>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 py-3 mt-6 mx-auto w-[80%] max-w-5xl rounded-full border border-white/10 backdrop-blur-xl bg-white/5 shadow-[0_8px_32px_rgba(0,0,0,0.25)]">
+
+    <!-- IZQUIERDA -->
+    <div class="text-lg font-bold text-cyan-400">
+        Unidad 1
+    </div>
+
+    <!-- DERECHA -->
+    <div class="text-sm font-semibold text-white opacity-80">
+        Endi
+    </div>
+
+</nav>
+
+<!-- MENÚ -->
+<aside id="menu" class="fixed top-0 left-[-340px] w-80 h-full p-6 transition-all duration-500 z-50">
+<div class="h-full glass-card rounded-[40px] p-6 flex flex-col">
+
+<div class="flex justify-between mb-8">
+<h2 class="text-white font-bold">Contenido</h2>
+<button onclick="toggleMenu()">✕</button>
+</div>
+
+<div>
+<p class="text-cyan-400 text-sm mb-3">Unidad 1</p>
+
+<ul class="space-y-2">
+<li onclick="irA('semana1')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 1</li>
+<li onclick="irA('semana2')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 2</li>
+<li onclick="irA('semana3')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 3</li>
+<li onclick="irA('semana4')" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Semana 4</li>
+</ul>
+</div>
+
+
+<div class="mt-auto space-y-3">
+<p class="text-cyan-400 text-sm">Unidades</p>
+
+<ul class="space-y-2">
+<li onclick="window.location.href='index.html'" class="p-3 hover:bg-white/5 cursor-pointer">Inicio</li>
+<li onclick="window.location.href='unidad1.html'" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Unidad 1</li>
+<li onclick="window.location.href='unidad2.html'" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Unidad 2</li>
+<li onclick="window.location.href='unidad3.html'" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Unidad 3</li>
+<li onclick="window.location.href='unidad4.html'" class="p-3 rounded-xl hover:bg-white/5 cursor-pointer">Unidad 4</li>
+</ul>
+</div>
+
+
+</div>
+</aside>
+
+<!-- CONTENEDOR GLOBAL -->
+<div class="w-full max-w-[1440px] mx-auto">
+
+<main class="px-8 pt-40 pb-20 space-y-24">
+
+<!-- ================= SEMANA 1 ================= -->
+<section id="semana1" class="space-y-10">
+
+<!-- Título -->
+<div class="glass-card p-8 rounded-3xl">
+<h2 class="text-3xl font-bold text-cyan-400 mb-2"> Semana 1</h2>
+<p class="text-slate-400">Fundamentos de la información y sistemas empresariales</p>
+</div>
+
+<!-- Contenido -->
+<div class="grid md:grid-cols-2 gap-8">
+
+<!-- TEXTO -->
+<div class="space-y-6">
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">La información en la empresa</h3>
+<p class="text-slate-400">
+La información es un recurso estratégico clave que permite la toma de decisiones, reduce la incertidumbre
+y mejora la eficiencia organizacional.
+</p>
+
+<ul class="mt-4 space-y-2 text-slate-300 text-sm">
+<li>✔ Exacta, oportuna, relevante y completa</li>
+<li>✔ Permite competitividad empresarial</li>
+</ul>
+
+<p class="mt-4 text-slate-400 text-sm">
+Ciclo de vida: Entrada → Procesamiento → Salida → Retroalimentación
+</p>
+
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Sistemas de Información</h3>
+<p class="text-slate-400">
+Un SI coordina procesos, automatiza tareas y conecta áreas como ventas, logística y finanzas.
+</p>
+
+<p class="text-sm text-slate-300 mt-3">
+Flujo: Entrada → Proceso → Almacenamiento → Salida
+</p>
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Tipos de Sistemas</h3>
+
+<ul class="text-sm text-slate-300 space-y-2">
+<li>TPS → Operaciones diarias</li>
+<li>MIS → Reportes gerenciales</li>
+<li>DSS → Decisiones complejas</li>
+<li>ERP → Integración total</li>
+<li>CRM → Gestión de clientes</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- IMAGEN -->
+<div class="glass-card rounded-3xl flex items-center justify-center text-slate-500">
+ <img src="img/img01.png" 
+         alt="Imagen Semana 1"
+         class="w-full h-full object-cover rounded-3xl">
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= SEMANA 2 ================= -->
+<section id="semana2" class="space-y-10">
+
+<div class="glass-card p-8 rounded-3xl">
+<h2 class="text-3xl font-bold text-indigo-400 mb-2"> Semana 2</h2>
+<p class="text-slate-400">Computación en la nube y modelos</p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="space-y-6">
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Computación en la nube</h3>
+<p class="text-slate-400">
+Permite acceder a recursos tecnológicos vía internet con alta escalabilidad y bajo costo.
+</p>
+
+<ul class="text-sm text-slate-300 mt-3 space-y-1">
+<li>IaaS → Infraestructura</li>
+<li>PaaS → Desarrollo</li>
+<li>SaaS → Software listo</li>
+</ul>
+
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Modelos de despliegue</h3>
+
+<ul class="text-sm text-slate-300 space-y-2">
+<li>Pública → Bajo costo</li>
+<li>Privada → Alta seguridad</li>
+<li>Híbrida → Flexible</li>
+<li>Comunitaria → Compartida</li>
+</ul>
+
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<p class="text-slate-400 text-sm">
+⚠ Riesgos: dependencia del proveedor, conexión y seguridad.
+</p>
+</div>
+
+</div>
+
+<div class="glass-card rounded-3xl flex items-center justify-center text-slate-500">
+<img src="img/img02.png" 
+         alt="Imagen Semana 2"
+         class="w-full h-full object-cover">
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= SEMANA 3 ================= -->
+<section id="semana3" class="space-y-10">
+
+<div class="glass-card p-8 rounded-3xl">
+<h2 class="text-3xl font-bold text-cyan-300 mb-2"> Semana 3</h2>
+<p class="text-slate-400">Administración y funciones de TI</p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="space-y-6">
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Administración en la nube</h3>
+
+<ul class="text-sm text-slate-300 space-y-2">
+<li>Gestión de usuarios</li>
+<li>Control de recursos</li>
+<li>Seguridad</li>
+<li>Backups</li>
+</ul>
+
+<p class="text-slate-400 text-sm mt-3">
+Mala gestión = costos altos innecesarios
+</p>
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Funciones de TI</h3>
+
+<ul class="text-sm text-slate-300 space-y-2">
+<li>Estratégicas → Innovación digital</li>
+<li>Tácticas → Proyectos TI</li>
+<li>Operativas → Soporte técnico</li>
+</ul>
+
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Tecnología</h3>
+
+<ul class="text-sm text-slate-300 space-y-2">
+<li>Inteligencia Artificial</li>
+<li>Big Data</li>
+<li>IoT</li>
+<li>Ciberseguridad</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="glass-card rounded-3xl flex items-center justify-center text-slate-500">
+<img src="img/img03.png" 
+         alt="Imagen Semana 3"
+         class="w-full h-full object-cover">
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= SEMANA 4 ================= -->
+<section id="semana4" class="space-y-10">
+
+<div class="glass-card p-8 rounded-3xl">
+<h2 class="text-3xl font-bold text-indigo-300 mb-2"> Semana 4</h2>
+<p class="text-slate-400">Infraestructura de TI</p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="space-y-6">
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Infraestructura de TI</h3>
+<p class="text-slate-400">
+Incluye servidores, redes, centros de datos y equipos tecnológicos.
+</p>
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Componentes</h3>
+
+<ul class="text-sm text-slate-300 space-y-2">
+<li>Hardware</li>
+<li>Software</li>
+<li>Redes</li>
+<li>Servicios</li>
+</ul>
+
+</div>
+
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="text-xl font-semibold mb-3">Tipos de infraestructura</h3>
+
+<ul class="text-sm text-slate-300 space-y-2">
+<li>Tradicional</li>
+<li>Cloud</li>
+<li>Híbrida</li>
+<li>Hiperconvergente</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="glass-card rounded-3xl flex items-center justify-center text-slate-500">
+<img src="img/img04.png" 
+         alt="Imagen Semana 4"
+         class="w-full h-full object-cover">
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+
+</div>
+
+<!-- TU JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
